@@ -1,2 +1,3 @@
-Welcome to the chromeextensions-knockoutjs wiki!
-There even is a page!
+
+Content
+* https://github.com/timstuyckens/chromeextensions-knockoutjs/wiki/Contribute
