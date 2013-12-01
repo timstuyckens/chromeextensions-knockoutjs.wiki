@@ -1,6 +1,6 @@
 As of version 2.6 you can edit viewmodel/binding values from the console.
 Make sure the option is checked:
-
+![Example - editbinding](https://raw.github.com/timstuyckens/chromeextensions-knockoutjs/master/wiki/options-shouldAddEditMethods.jpg)
 
 Then you will have 3 extra methods in pages that use knockoutjs. Each method has autocompletion.
 * editBinding
