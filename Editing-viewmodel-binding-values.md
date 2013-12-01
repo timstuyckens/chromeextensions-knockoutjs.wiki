@@ -1,4 +1,4 @@
-As of version 2.6 you can edit viewmodel/binding values from the console.
+As of version 2.6.1 you can edit viewmodel/binding values from the console.
 Make sure the option is checked:
 ![Example - editbinding](https://raw.github.com/timstuyckens/chromeextensions-knockoutjs/master/wiki/options-shouldAddEditMethods.jpg)
 
